@@ -1,0 +1,6 @@
+renders/
+footage/
+vault_test/
+__pycache__/
+*.log
+_tmp_*

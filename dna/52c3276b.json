@@ -1,0 +1,33 @@
+{
+ "file": "52c3276b.mp4",
+ "probe": {
+  "duration": 20.0,
+  "fps": 24.0,
+  "w": 960,
+  "h": 540,
+  "has_audio": false
+ },
+ "shot_lengths": [
+  12.0,
+  8.0
+ ],
+ "palette": [
+  "#030307",
+  "#030307",
+  "#040408",
+  "#040408",
+  "#010002",
+  "#050408",
+  "#070509",
+  "#070509",
+  "#020204",
+  "#010002"
+ ],
+ "mean_volume_db": -90.0,
+ "analysis": {
+  "avg_shot_s": 10.0,
+  "shot_count": 2,
+  "pacing": "CONTEMPLATIVE \u2014 long holds, tension through stillness",
+  "palette_mood": "COOL \u2014 dread, technology, distance"
+ }
+}
